@@ -12,28 +12,28 @@ Overview
     * - build status
       - |testing| |codestyle| |coverage|
 
-.. |docs| image:: https://github.com/GDC-Trailblazer/gdctb_spp/actions/workflows/docs.yml/badge.svg
-    :target: https://github.com/GDC-Trailblazer/gdctb_spp/actions/workflows/docs.yml
+.. |docs| image:: https://github.com/Geospace-Dynamics-Constellation/gdc_spp/actions/workflows/docs.yml/badge.svg
+    :target: https://github.com/Geospace-Dynamics-Constellation/gdc_spp/actions/workflows/docs.yml
     :alt: Documentation Build Status
 
-.. |testing| image:: https://github.com/GDC-Trailblazer/gdctb_spp/actions/workflows/testing.yml/badge.svg
-    :target: https://github.com/GDC-Trailblazer/gdctb_spp/actions/workflows/testing.yml
+.. |testing| image:: https://github.com/Geospace-Dynamics-Constellation/gdc_spp/actions/workflows/testing.yml/badge.svg
+    :target: https://github.com/Geospace-Dynamics-Constellation/gdc_spp/actions/workflows/testing.yml
     :alt: Build Status
 
-.. |coverage| image:: https://codecov.io/gh/GDC-Trailblazer/gdctb_spp/branch/main/graph/badge.svg?token=PSEF942JD2 
-    :target: https://codecov.io/gh/GDC-Trailblazer/gdctb_spp
+.. |coverage| image:: https://codecov.io/gh/Geospace-Dynamics-Constellation/gdc_spp/branch/main/graph/badge.svg?token=PSEF942JD2 
+    :target: https://codecov.io/gh/Geospace-Dynamics-Constellation/gdc_spp
 
-.. |codestyle| image:: https://github.com/GDC-Trailblazer/gdctb_spp/actions/workflows/codestyle.yml/badge.svg
-    :target: https://github.com/GDC-Trailblazer/gdctb_spp/actions/workflows/codestyle.yml
+.. |codestyle| image:: https://github.com/Geospace-Dynamics-Constellation/gdc_spp/actions/workflows/codestyle.yml/badge.svg
+    :target: https://github.com/Geospace-Dynamics-Constellation/gdc_spp/actions/workflows/codestyle.yml
     :alt: Codestyle and linting using flake8
 
-.. |readthedocs| image:: https://readthedocs.org/projects/gdctb-spp/badge/?version=latest
-    :target: https://gdctb-spp.readthedocs.io/en/latest/?badge=latest
+.. |readthedocs| image:: https://readthedocs.org/projects/gdc-spp/badge/?version=latest
+    :target: https://gdc-spp.readthedocs.io/en/latest/?badge=latest
     :alt: Documentation Status
 
 .. end-badges
 
-A Python package to process and analyze data from GDCTB SPP.
+A Python package to process and analyze data from GDC SPP.
 
 Contributing
 ------------

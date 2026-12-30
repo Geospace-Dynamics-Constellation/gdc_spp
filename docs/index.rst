@@ -1,7 +1,7 @@
 Documentation
 -------------
 
-This is the documentation for gdctb spp.
+This is the documentation for gdc spp.
 
 .. toctree::
    :maxdepth: 2

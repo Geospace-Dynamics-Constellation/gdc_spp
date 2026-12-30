@@ -28,7 +28,7 @@ jobs:
         python -m pip install --upgrade pip
         python -m pip install -e .[test]
     - name: Run tests
-      run: pytest --pyargs gdctb_spp docs --cov gdctb_spp
+      run: pytest --pyargs gdc_spp docs --cov gdc_spp
       env:
         PLATFORM: ${{ matrix.platform }}
     - name: Upload coverage reports to Codecov with GitHub Action

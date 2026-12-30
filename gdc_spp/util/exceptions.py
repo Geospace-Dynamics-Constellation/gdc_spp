@@ -22,9 +22,9 @@ __all__ = [
 
 class sppWarning(Warning):
     """
-    The base warning class from which all GDCTB SPP warnings should inherit.
+    The base warning class from which all GDC SPP warnings should inherit.
 
-    Any warning inheriting from this class is handled by the GDCTB SPP
+    Any warning inheriting from this class is handled by the GDC SPP
     logger. This warning should not be issued in normal code. Use
     "sppUserWarning" instead or a specific sub-class.
     """
@@ -32,7 +32,7 @@ class sppWarning(Warning):
 
 class sppUserWarning(UserWarning, sppWarning):
     """
-    The primary warning class for GDCTB SPP.
+    The primary warning class for GDC SPP.
 
     Use this if you do not need a specific type of warning.
     """

@@ -147,7 +147,7 @@ docs/_build
 docs/generated
 docs/api
 docs/whatsnew/latest_changelog.txt
-gdctb_spp/_version.py
+gdc_spp/_version.py
 htmlcov/
 
 

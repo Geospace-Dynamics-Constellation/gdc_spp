@@ -20,10 +20,10 @@ level guiding requirements or that provide more detail or context. See example b
     * - `Heliophysics Division Science Data Management Policy <https://science.nasa.gov/science-pink/s3fs-public/atoms/files/HPD%20Data%20Policy_Final_20220209.pdf>`_
       - HPD-SDMP 
       - 14 Feb 2022
-    * - GDCTB SPP Project Level Requirement Appendix (PLRA)   
-      - GDCTB SPP-SYS-REQ-0027 
+    * - GDC SPP Project Level Requirement Appendix (PLRA)   
+      - GDC SPP-SYS-REQ-0027 
       - 13 Oct 2021 
-    * - GDCTB SPP Project Data Management Plan (PDMP)
+    * - GDC SPP Project Data Management Plan (PDMP)
       - MGMT-PLAN-0015
       - 7 Oct 2021
 

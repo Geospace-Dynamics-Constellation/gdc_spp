@@ -18,9 +18,9 @@ To link to methods, classes, or modules in your repo you have to use backticks, 
 
 .. code-block:: rst
 
-    `gdctb_spp.io.read_file`
+    `gdc_spp.io.file_tools.read_file`
 
-generates a link like this: `gdctb_spp.io.read_file`.
+generates a link like this: `gdc_spp.io.file_tools.read_file`.
 
 Links can also be generated to external packages via
 `intersphinx <http://www.sphinx-doc.org/en/master/ext/intersphinx.html>`_:
